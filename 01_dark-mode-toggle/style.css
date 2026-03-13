@@ -37,4 +37,5 @@ button:hover{
 .dark button{
     background: white;
     color: black;
+    animation: 20s;
 }
